@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Baby 💜</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+    font-family: Arial, sans-serif;
+}
+
+/* card container */
+.card {
+    width: 340px;
+    height: 220px;
+    perspective: 1000px;
+}
+
+/* inner flip */
+.inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+    cursor: pointer;
+}
+
+/* flip effect */
+.card.open .inner {
+    transform: rotateY(180deg);
+}
+
+/* front */
+.front, .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    backface-visibility: hidden;
+}
+
+/* front design */
+.front {
+    background: linear-gradient(135deg, #6a11cb, #a18cd1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+
+.front h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.front p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* back (letter) */
+.back {
+    background: white;
+    transform: rotateY(180deg);
+    padding: 20px;
+    box-sizing: border-box;
+    color: #444;
+    overflow-y: auto;
+}
+
+.back h3 {
+    color: #7b2cbf;
+    margin-top: 0;
+}
+
+.heart {
+    color: #ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" onclick="this.classList.toggle('open')">
+    <div class="inner">
+
+        <!-- FRONT -->
+        <div class="front">
+            💜 For My Baby 💜
+            <p>Click to open your letter</p>
+        </div>
+
+        <!-- BACK -->
+        <div class="back">
+            <h3>Hi baby 💜</h3>
+
+            <p>
+            Gusto ko lang sabihin na sobrang saya ko na dumating ka sa buhay ko.
+            Hindi man perfect lahat, pero ikaw yung dahilan kung bakit gumagaan araw ko.
+            </p>
+
+            <p>
+            Sa bawat usapan natin, sa bawat tawa, at kahit sa simpleng moments lang,
+            sobrang halaga mo sa’kin.
+            </p>
+
+            <p>
+            Pangako, aalagaan kita at hindi kita sasaktan.
+            Lagi kitang pipiliin, araw-araw. 💜
+            </p>
+
+            <p>
+            I love you so much baby <span class="heart">♥</span>
+            </p>
+
+            <p>— (Your name)</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
